@@ -56,7 +56,7 @@ The main objective of this project is to build an end-to-end data pipeline to pr
 
 ## Dashboard
 
-A dashboard is created using Looker Studio, providing interactive visualizations and insights into the renewable energy power plants data. The dashboard allows users to explore various aspects of the data, including geographical distribution, renewable energy adoption through years, energy sources, capacity trends, and more. A live dashboard will be available [here](https://lookerstudio.google.com/s/gOR1R7FDw9g) for a period of time.
+A dashboard is created using Looker Studio, providing interactive visualizations and insights into the renewable energy power plants data. The dashboard allows users to explore various aspects of the data, including geographical distribution, renewable energy adoption through years, energy sources, capacity trends, and more. A live dashboard will was available for a period of time.
 
 ![Dashboard](./img/dashboard.png)
 
